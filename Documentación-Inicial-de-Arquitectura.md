@@ -39,6 +39,13 @@ El objetivo que tenemos con este sistema es poder brindarle al usuario una maner
 * Cuentas de los usuarios
 
 ## Dimensión del Sistema 
+
+Se estima que los tiempos de espera del programa se gestionan por medio de la teoría de colas para que, de acuerdo con los servidores, la cantidad de clientes, la llegada y salida de datos para así diseñar un sistema equilibrado para dar respuesta a los clientes de forma rápida y eficiente sin un alto costo de sostenibilidad.
+
+Ya que este proyecto está destinado a todo el público portador de tarjetas de créditos o créditos a cuotas, además de que se encuentre en diversas plataformas de compra, se planea que a largo plazo que una gran cantidad de usuarios lo utilicen, aunque para las etapas iniciales se estará proyectado para un pequeño grupo de personas que utilicen los simuladores tanto de las cotizaciones como de las páginas de ventas y servicios.
+
+Desde el ámbito de riesgos inicialmente podemos decir que son bajos ya que no se necesita manejo de gran cantidad de datos ni sobresaturación del servidor en cuestión, aunque de igual manera a medida que se avance en el proyecto, estos factores también avanzan. Otro factor de gran importancia es la seguridad, los riesgos y preocupaciones son los más importantes del sistema ya que al manejar datos tan importantes como lo son las credenciales de una tarjeta de crèdito se tomò la decisión de usar una herramienta de encriptación de alto nivel para que desde ningún usuario ni servicio ya sea interno o externo y diferente del usuario mismo y sistema, pueda acceder a los datos de los usuarios.
+
 ## Diagrama de Clases 
 
 Para poderlo observar de mejor forma y poder ampliar la imagen sin perder calidad y que la imagen sea clara pueden acceder a este link: [Diagrama de clases - P2 TUYA](https://i.imgur.com/8h0vJ8z.png)
