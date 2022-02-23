@@ -8,7 +8,7 @@ En este proyecto se plantea implementar un sistema para poder brindarle a sus us
 
 ## Integrantes 
 * Simón Marín
-* Manuela Moreno
 * Julián Ramírez
+* Manuela Moreno
 * Santiago Alzate 
 * Liz Oriana Rodrigues
