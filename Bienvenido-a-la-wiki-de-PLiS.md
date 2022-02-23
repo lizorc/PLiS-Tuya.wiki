@@ -4,7 +4,7 @@ En este proyecto se plantea implementar un sistema para poder brindarle a sus us
 
 ## Logo 
 
-<img width="962" alt="image" src="https://user-images.githubusercontent.com/79216103/155416615-ce749fc7-9735-4e43-97da-f032efd174e2.png">
+<img width="962" alt="image" src="https://user-images.githubusercontent.com/79216103/155416778-0269eb00-0c25-4985-91c1-9456c4e8cb9c.png">
 
 ## Integrantes 
 * Simón Marín
