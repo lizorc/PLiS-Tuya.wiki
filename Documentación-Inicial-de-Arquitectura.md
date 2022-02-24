@@ -48,11 +48,14 @@ Desde el ámbito de riesgos inicialmente podemos decir que son bajos ya que no s
 
 ## Diagrama de Clases 
 
-Para poderlo observar de mejor forma y poder ampliar la imagen sin perder calidad y que la imagen sea clara pueden acceder a este link: [Diagrama de clases - P2 TUYA](https://i.imgur.com/8h0vJ8z.png)
+Para poderlo observar de mejor forma y poder ampliar la imagen sin perder calidad y que la imagen sea clara pueden acceder a este link: [Diagrama de clases - TUYA](https://i.imgur.com/8h0vJ8z.png)
 
 <img width="807" alt="image" src="https://user-images.githubusercontent.com/79216103/155392070-46cbae8e-bcd0-43bd-b9c0-e256a26ff380.png">
 
 
 ## Diagrama de Componentes del Sistema
 
-Para poderlo observar de mejor forma y poder ampliar la imagen sin perder calidad y que la imagen sea clara pueden acceder a este link: [Diagrama de componentes - P2 TUYA](hhhhh)
+Para poderlo observar de mejor forma y poder ampliar la imagen sin perder calidad y que la imagen sea clara pueden acceder a este link: [Diagrama de componentes - TUYA](https://i.imgur.com/MhkEsnp.jpg)
+
+<img width="1391" alt="image" src="https://user-images.githubusercontent.com/79216103/155449659-8395438a-56da-4f29-9dfb-4e757fc1cc78.png">
+
