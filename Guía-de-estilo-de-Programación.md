@@ -26,6 +26,12 @@ Esta sección comprende lo que debe considerarse como los elementos de codificac
  import Footer from './Footer';
  ```
 
+* Para exportar los componentes se debe realizar
+
+ ```JavaScript
+ export default component
+ ```
+
 ## Propiedades
 
 **Nombre**
