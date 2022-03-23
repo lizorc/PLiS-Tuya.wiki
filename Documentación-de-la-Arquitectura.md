@@ -1,7 +1,3 @@
-
-
-# Contenido 
-
 ## Alcance 
 
 El sistema consistirá en el desarrollo de un simulador que permitirá al usuario realizar simulaciones de pagos ya sea de productos o servicios usando tarjetas de crédito donde se tendrán en cuenta factores como las tasas de interés, número de cuotas, impuestos y demás.
