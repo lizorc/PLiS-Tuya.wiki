@@ -1,9 +1,4 @@
-# Historial de Cambios 
 
-| Fecha | Descripción | Realizado por | Revisión |
-| ------------- | ------------- | ------------- | ------------- |
-| 24/02/2022  | Creación del documento  | Julián Ramírez y Liz Rodrigues  | 1.0 |
-| 24/03/2022  | Actualización y Reorganización  | Julián Ramírez y Liz Rodrigues  | 2.0 |
 
 # Contenido 
 
