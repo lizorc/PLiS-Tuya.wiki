@@ -1,0 +1,1 @@
+Aquí se encuentran los registros de las reuniones realizadas entre el equipo PLiS y los Scrum Master encargados.
