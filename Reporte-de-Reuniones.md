@@ -9,4 +9,4 @@ Aquí se encuentran los registros de las reuniones realizadas entre el equipo PL
 | 31/03/2022  |  [Imagen](https://i.imgur.com/b2cS9MS.png) |
 | 21/04/2022  |  [Imagen]() |
 | 29/04/2022  |  [Imagen]() |
-| 01/05/2022  |  [Imagen](https://i.imgur.com/wj7CV0a.png) |
+| 01/05/2022  |  [Grabación](https://eafit-my.sharepoint.com/:v:/g/personal/jsdiazo_eafit_edu_co/ERYtWDXBZCZFo0tNd6oHOyABOh11LNHuP-S67fRUU4aEAQg) |
