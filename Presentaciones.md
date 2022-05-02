@@ -6,4 +6,6 @@ Esta página está destinada para almacenar las presentaciones realizadas a lo l
 ## Presentación 1º seguimiento
 [Presentación.pdf](https://github.com/lizorc/PLiS/files/8341719/Presentacion.pdf)
 
+## Presentación 2º seguimiento
+[Presentación.pdf](https://github.com/lizorc/PLiS/files/8600100/Presentacion.pdf)
 
