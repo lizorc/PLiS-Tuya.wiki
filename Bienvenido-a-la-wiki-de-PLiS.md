@@ -8,6 +8,7 @@ En este proyecto se plantea implementar un sistema para poder brindarle a sus us
 | ------------- | ------------- | ------------- | ------------- |
 | 24/02/2022  | Creación del documento  | Julián Ramírez y Liz Rodrigues  | 1.0 |
 | 24/03/2022  | Actualización, reorganización y nuevas paginas  | Julián Ramírez y Liz Rodrigues  | 2.0 |
+| 02/05/2022  | Actualización, reorganización y nuevas paginas  | Julián Ramírez y Liz Rodrigues  | 3.0 |
 
 ## Logo 
 
