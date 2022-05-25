@@ -7,6 +7,8 @@ Aquí se encuentran los registros de las reuniones realizadas entre el equipo PL
 | 17/03/2022  | [Grabación](https://eafit-my.sharepoint.com/personal/jsdiazo_eafit_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjsdiazo%5Feafit%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FS03%5F%20Gesti%C3%B3n%20de%20proyectos%2D20220317%5F165821%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4&parent=%2Fpersonal%2Fjsdiazo%5Feafit%5Fedu%5Fco%2FDocuments%2FGrabaciones&wdLOR=cBB953B14%2D3C0A%2DDE43%2D83CC%2DDBBFC7C2AF71&ga=1)  |
 | 24/03/2022  | [Grabación](https://eafit-my.sharepoint.com/personal/jsdiazo_eafit_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjsdiazo%5Feafit%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FS04%5F%20Gesti%C3%B3n%20de%20proyectos%2D20220324%5F170248%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4&parent=%2Fpersonal%2Fjsdiazo%5Feafit%5Fedu%5Fco%2FDocuments%2FGrabaciones&wdLOR=cE2EAF877%2DB10D%2D9649%2DB0EA%2DE3ED6D676363&ga=1)  |
 | 31/03/2022  |  [Imagen](https://i.imgur.com/b2cS9MS.png) |
-| 21/04/2022  |  [Imagen]() |
-| 29/04/2022  |  [Imagen]() |
+| 21/04/2022  |  [Grabación](https://eafit-my.sharepoint.com/:v/g/personal/jsdiazo_eafit_co/ESbTY-q4-HhFpVgi0adKsUIBoKbIAQ3C9mhY5V1gLxwWw) |
+| 28/04/2022  |  [Grabación](https://eafit-my.sharepoint.com/:v/g/personal/jsdiazo_eafit_co/ESbTY-q4-HhFpVgi0adKsUIBoKbIAQ3C9mhY5V1gLxwWw) |
 | 01/05/2022  |  [Grabación](https://eafit-my.sharepoint.com/:v:/g/personal/jsdiazo_eafit_edu_co/ERYtWDXBZCZFo0tNd6oHOyABOh11LNHuP-S67fRUU4aEAQg) |
+| 12/05/2022  |  [Grabación](https://eafit-my.sharepoint.com/personal/jsdiazo_eafit_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjsdiazo%5Feafit%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FS04%5F%20Gesti%C3%B3n%20de%20proyectos%2D20220512%5F160551%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4&parent=%2Fpersonal%2Fjsdiazo%5Feafit%5Fedu%5Fco%2FDocuments%2FGrabaciones) |
+| 17/05/2022  |  [Grabación]() |
