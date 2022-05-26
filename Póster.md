@@ -10,4 +10,10 @@ En esta sección se presenta el resumen y el póster de acuerdo a su versión.
 
 [Poster - Conciencia de promociones.pdf](https://github.com/lizorc/PLiS/files/8600096/Poster.-.Conciencia.de.promociones.pdf)
 
+## Tercera Versión
+[Resumen-Poster-2.pdf](https://github.com/lizorc/PLiS/files/8600083/Resumen-Poster-2.pdf)
+
+[Conciencia de promociones.pdf](https://github.com/lizorc/PLiS/files/8782544/Conciencia.de.promociones.pdf)
+
+
 
